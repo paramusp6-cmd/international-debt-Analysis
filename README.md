@@ -167,4 +167,4 @@ Add screenshots of your Power BI and Streamlit dashboards in the
 
 ## 👨‍💻 Author
 
-**Prem**
+**Parameshwari**

@@ -1,0 +1,119 @@
+Country_Code,Country_Name,Income Group,Region,Lending category
+ALB,Albania,Upper middle income,Europe & Central Asia,IBRD
+DZA,Algeria,Upper middle income,Middle East & North Africa,IBRD
+AGO,Angola,Lower middle income,Sub-Saharan Africa,IBRD
+ARG,Argentina,Upper middle income,Latin America & Caribbean,IBRD
+ARM,Armenia,Upper middle income,Europe & Central Asia,IBRD
+AZE,Azerbaijan,Upper middle income,Europe & Central Asia,IBRD
+BGD,Bangladesh,Lower middle income,South Asia,IDA
+BLR,Belarus,Upper middle income,Europe & Central Asia,IBRD
+BLZ,Belize,Upper middle income,Latin America & Caribbean,Blend
+BEN,Benin,Lower middle income,Sub-Saharan Africa,IDA
+BTN,Bhutan,Lower middle income,South Asia,IDA
+BOL,Bolivia,Lower middle income,Latin America & Caribbean,IBRD
+BIH,Bosnia and Herzegovina,Upper middle income,Europe & Central Asia,IBRD
+BWA,Botswana,Upper middle income,Sub-Saharan Africa,IBRD
+BRA,Brazil,Upper middle income,Latin America & Caribbean,IBRD
+BFA,Burkina Faso,Low income,Sub-Saharan Africa,IDA
+BDI,Burundi,Low income,Sub-Saharan Africa,IDA
+CPV,Cabo Verde,Upper middle income,Sub-Saharan Africa,Blend
+KHM,Cambodia,Lower middle income,East Asia & Pacific,IDA
+CMR,Cameroon,Lower middle income,Sub-Saharan Africa,Blend
+TCD,Chad,Low income,Sub-Saharan Africa,IDA
+CHN,China,Upper middle income,East Asia & Pacific,IBRD
+COL,Colombia,Upper middle income,Latin America & Caribbean,IBRD
+COM,Comoros,Lower middle income,Sub-Saharan Africa,IDA
+COD,"Congo, Dem. Rep.",Low income,Sub-Saharan Africa,IDA
+COG,"Congo, Rep.",Lower middle income,Sub-Saharan Africa,Blend
+CIV,Cote d'Ivoire,Lower middle income,Sub-Saharan Africa,Blend
+DJI,Djibouti,Lower middle income,Middle East & North Africa,IDA
+DMA,Dominica,Upper middle income,Latin America & Caribbean,Blend
+DOM,Dominican Republic,Upper middle income,Latin America & Caribbean,IBRD
+ECU,Ecuador,Upper middle income,Latin America & Caribbean,IBRD
+EGY,"Egypt, Arab Rep.",Lower middle income,Middle East & North Africa,IBRD
+SLV,El Salvador,Upper middle income,Latin America & Caribbean,IBRD
+ERI,Eritrea,Low income,Sub-Saharan Africa,IDA
+SWZ,Eswatini,Lower middle income,Sub-Saharan Africa,Blend
+ETH,Ethiopia,,Sub-Saharan Africa,IDA
+FJI,Fiji,Upper middle income,East Asia & Pacific,Blend
+GAB,Gabon,Upper middle income,Sub-Saharan Africa,IBRD
+GMB,"Gambia, The",Low income,Sub-Saharan Africa,IDA
+GEO,Georgia,Upper middle income,Europe & Central Asia,IBRD
+GHA,Ghana,Lower middle income,Sub-Saharan Africa,IDA
+GRD,Grenada,Upper middle income,Latin America & Caribbean,Blend
+GTM,Guatemala,Upper middle income,Latin America & Caribbean,IBRD
+GIN,Guinea,Lower middle income,Sub-Saharan Africa,IDA
+GNB,Guinea-Bissau,Low income,Sub-Saharan Africa,IDA
+GUY,Guyana,High income,Latin America & Caribbean,IDA
+HTI,Haiti,Lower middle income,Latin America & Caribbean,IDA
+HND,Honduras,Lower middle income,Latin America & Caribbean,IDA
+IND,India,Lower middle income,South Asia,IBRD
+IDN,Indonesia,Upper middle income,East Asia & Pacific,IBRD
+IRN,"Iran, Islamic Rep.",Upper middle income,Middle East & North Africa,IBRD
+JAM,Jamaica,Upper middle income,Latin America & Caribbean,IBRD
+JOR,Jordan,Lower middle income,Middle East & North Africa,IBRD
+KAZ,Kazakhstan,Upper middle income,Europe & Central Asia,IBRD
+KEN,Kenya,Lower middle income,Sub-Saharan Africa,Blend
+XKX,Kosovo,Upper middle income,Europe & Central Asia,IDA
+KGZ,Kyrgyz Republic,Lower middle income,Europe & Central Asia,IDA
+LAO,Lao PDR,Lower middle income,East Asia & Pacific,IDA
+LBN,Lebanon,Lower middle income,Middle East & North Africa,IBRD
+LSO,Lesotho,Lower middle income,Sub-Saharan Africa,IDA
+LBR,Liberia,Low income,Sub-Saharan Africa,IDA
+MDG,Madagascar,Low income,Sub-Saharan Africa,IDA
+MWI,Malawi,Low income,Sub-Saharan Africa,IDA
+MDV,Maldives,Upper middle income,South Asia,IDA
+MLI,Mali,Low income,Sub-Saharan Africa,IDA
+MRT,Mauritania,Lower middle income,Sub-Saharan Africa,IDA
+MUS,Mauritius,Upper middle income,Sub-Saharan Africa,IBRD
+MEX,Mexico,Upper middle income,Latin America & Caribbean,IBRD
+MDA,Moldova,Upper middle income,Europe & Central Asia,IBRD
+MNG,Mongolia,Upper middle income,East Asia & Pacific,IBRD
+MAR,Morocco,Lower middle income,Middle East & North Africa,IBRD
+MOZ,Mozambique,Low income,Sub-Saharan Africa,IDA
+MMR,Myanmar,Lower middle income,East Asia & Pacific,IDA
+NPL,Nepal,Lower middle income,South Asia,IDA
+NIC,Nicaragua,Lower middle income,Latin America & Caribbean,IDA
+NER,Niger,Low income,Sub-Saharan Africa,IDA
+NGA,Nigeria,Lower middle income,Sub-Saharan Africa,Blend
+MKD,North Macedonia,Upper middle income,Europe & Central Asia,IBRD
+PAK,Pakistan,Lower middle income,Middle East & North Africa,Blend
+PNG,Papua New Guinea,Lower middle income,East Asia & Pacific,Blend
+PRY,Paraguay,Upper middle income,Latin America & Caribbean,IBRD
+PER,Peru,Upper middle income,Latin America & Caribbean,IBRD
+PHL,Philippines,Lower middle income,East Asia & Pacific,IBRD
+RWA,Rwanda,Low income,Sub-Saharan Africa,IDA
+WSM,Samoa,Upper middle income,East Asia & Pacific,IDA
+STP,Sao Tome and Principe,Lower middle income,Sub-Saharan Africa,IDA
+SEN,Senegal,Lower middle income,Sub-Saharan Africa,IDA
+SRB,Serbia,Upper middle income,Europe & Central Asia,IBRD
+SLE,Sierra Leone,Low income,Sub-Saharan Africa,IDA
+SLB,Solomon Islands,Lower middle income,East Asia & Pacific,IDA
+SOM,"Somalia, Fed. Rep.",Low income,Sub-Saharan Africa,IDA
+LKA,Sri Lanka,Lower middle income,South Asia,IDA
+LCA,St. Lucia,Upper middle income,Latin America & Caribbean,Blend
+VCT,St. Vincent and the Grenadines,Upper middle income,Latin America & Caribbean,Blend
+SDN,Sudan,Low income,Sub-Saharan Africa,IDA
+SYR,Syrian Arab Republic,Low income,Middle East & North Africa,IDA
+TJK,Tajikistan,Lower middle income,Europe & Central Asia,IDA
+TZA,Tanzania,Lower middle income,Sub-Saharan Africa,IDA
+THA,Thailand,Upper middle income,East Asia & Pacific,IBRD
+TLS,Timor-Leste,Lower middle income,East Asia & Pacific,Blend
+TGO,Togo,Low income,Sub-Saharan Africa,IDA
+TON,Tonga,Upper middle income,East Asia & Pacific,IDA
+TUN,Tunisia,Lower middle income,Middle East & North Africa,IBRD
+TUR,Turkiye,Upper middle income,Europe & Central Asia,IBRD
+TKM,Turkmenistan,Upper middle income,Europe & Central Asia,IBRD
+UGA,Uganda,Low income,Sub-Saharan Africa,IDA
+UKR,Ukraine,Upper middle income,Europe & Central Asia,IBRD
+UZB,Uzbekistan,Lower middle income,Europe & Central Asia,Blend
+VUT,Vanuatu,Lower middle income,East Asia & Pacific,IDA
+VNM,Viet Nam,Lower middle income,East Asia & Pacific,IBRD
+YEM,"Yemen, Rep.",Low income,Middle East & North Africa,IDA
+ZMB,Zambia,Lower middle income,Sub-Saharan Africa,IDA
+ZWE,Zimbabwe,Lower middle income,Sub-Saharan Africa,Blend
+AFG,Afghanistan,Low income,Middle East & North Africa,IDA
+MNE,Montenegro,Upper middle income,Europe & Central Asia,IBRD
+IRQ,Iraq,Upper middle income,Middle East & North Africa,IBRD
+SUR,Suriname,Upper middle income,Latin America & Caribbean,Blend
+GNQ,Equatorial Guinea,Upper middle income,Sub-Saharan Africa,IBRD
